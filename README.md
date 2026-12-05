@@ -9,10 +9,8 @@ Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una pla
 | Proyecto | Qué hace | Stack |
 | --- | --- | --- |
 | **WebCNC** | Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Hoy está incorporado al ERP de la empresa. *(Repo propio próximamente.)* | React · Supabase |
-| [**order-manager**](https://github.com/Luis1Gonzalez/order-manager) | Gestor de pedidos online para una carnicería (proyecto de portafolio con demo). | Next.js · PostgreSQL · Supabase |
-| [**calculador-desarrollo**](https://github.com/Luis1Gonzalez/calculador-desarrollo) | Calcula el desarrollo de piezas de chapa plegada. | React · Vite · Tailwind |
-| [**genera-nombre-chapa**](https://github.com/Luis1Gonzalez/genera-nombre-chapa) | Genera nombres correlativos de piezas y los copia al portapapeles para el CAD/CAM. | React · Vite · Tailwind |
-| [**fp-traker**](https://github.com/Luis1Gonzalez/fp-traker) | Organizador de tareas, apuntes y evaluaciones del FP. | JavaScript |
+| [**order-manager**](https://github.com/Luis1Gonzalez/order-manager) | Gestor de pedidos online para una carnicería (proyecto de portafolio). [Ver demo](https://pedidos-carniceria.netlify.app/) | Next.js · PostgreSQL · Supabase |
+| [**fp-tracker**](https://github.com/Luis1Gonzalez/fp-tracker) | Organizador de tareas, apuntes y evaluaciones del FP. | JavaScript |
 
 ### Herramientas
 
