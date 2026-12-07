@@ -9,7 +9,9 @@ Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una pla
 | Proyecto | Qué hace | Stack |
 | --- | --- | --- |
 | **WebCNC** | Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Hoy está incorporado al ERP de la empresa. *(Repo propio próximamente.)* | React · Supabase |
+| [**mes-metal**](https://github.com/Luis1Gonzalez/mes-metal) | Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol. [Ver demo](https://luis1gonzalez.github.io/mes-metal/) | React · Supabase |
 | [**order-manager**](https://github.com/Luis1Gonzalez/order-manager) | Gestor de pedidos online para una carnicería (proyecto de portafolio). [Ver demo](https://pedidos-carniceria.netlify.app/) | Next.js · PostgreSQL · Supabase |
+| [**mi-lista-compras**](https://github.com/Luis1Gonzalez/mi-lista-compras) | Lista de la compra compartida para la familia. | React · Supabase |
 | [**fp-tracker**](https://github.com/Luis1Gonzalez/fp-tracker) | Organizador de tareas, apuntes y evaluaciones del FP. | JavaScript |
 
 ### Herramientas
