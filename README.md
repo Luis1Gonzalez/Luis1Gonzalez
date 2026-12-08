@@ -39,8 +39,8 @@ Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, ca
   <tr>
     <td width="50%" valign="top">
       <h3>⚙️ WebCNC</h3>
-      <p>Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Hoy está incorporado al ERP de la empresa.</p>
-      <p><sub>React · Supabase · <i>Repo propio próximamente</i></sub></p>
+      <p>Desarrollado en colaboración con Cimesa. Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Está incorporado al ERP de la empresa.</p>
+      <p><sub>React · PostgreSQL · <i>Colaboración con Cimesa</i></sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🥩 <a href="https://github.com/Luis1Gonzalez/order-manager">order-manager</a></h3>
