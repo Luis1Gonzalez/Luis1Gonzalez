@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Luis González · Programador de producción CNC · Desarrollo web">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Luis González · Programador CNC · Planificación y control de la producción">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f172a"/>
@@ -40,8 +40,8 @@
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
     <text x="60" y="108" fill="#f8fafc" font-size="52" font-weight="700">Luis González</text>
     <rect x="62" y="128" width="120" height="4" rx="2" fill="url(#laser)"/>
-    <text x="60" y="172" fill="#cbd5e1" font-size="24">Programador de producción CNC · Desarrollo web</text>
-    <text x="60" y="212" fill="#94a3b8" font-size="18">Del taller al código: herramientas para organizar la producción en planta</text>
+    <text x="60" y="172" fill="#cbd5e1" font-size="22">Programador CNC · Planificación y control de la producción</text>
+    <text x="60" y="212" fill="#94a3b8" font-size="18">Desarrollo de un MES para talleres de chapa · Lantek · NC Express</text>
     <text x="60" y="244" fill="#64748b" font-size="16">Zaragoza, España</text>
   </g>
 </svg>
