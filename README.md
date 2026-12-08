@@ -6,7 +6,7 @@ Programador de producción CNC en Zaragoza. Llevo desde 2016 en el sector del me
 
 Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una planta. A partir de esas necesidades desarrollo herramientas web sencillas para organizar y seguir el trabajo de producción.
 
-## 🏭 Proyecto destacado
+## 🏭 Proyectos destacados
 
 ### [mes-metal](https://github.com/Luis1Gonzalez/mes-metal) · [Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
 
@@ -19,6 +19,18 @@ Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de produc
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
+### [Enrolla2](https://github.com/Luis1Gonzalez/Enrolla2) · [Ver demo →](https://luis1gonzalez.github.io/Enrolla2/)
+
+Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, caja, pantalla de cocina (KDS), mostrador con código de recogida, pantalla de turnos y panel de ventas, todo en tiempo real y con PIN por rol.
+
+<a href="https://luis1gonzalez.github.io/Enrolla2/">
+  <img src="https://raw.githubusercontent.com/Luis1Gonzalez/Enrolla2/main/docs/capturas/cocina.png" alt="Pantalla de cocina de Enrolla2" width="100%">
+</a>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
 ## 🧰 Otros proyectos
