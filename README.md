@@ -12,7 +12,7 @@ Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una pla
 
 [Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
 
-Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol.
+Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol. En desarrollo hasta llegar a ser un MES completo.
 
 <a href="https://luis1gonzalez.github.io/mes-metal/">
   <img src="https://raw.githubusercontent.com/Luis1Gonzalez/mes-metal/main/docs/capturas/tablero-lotes.png" alt="Tablero de lotes de mes-metal" width="100%">
@@ -55,7 +55,7 @@ Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, ca
   <tr>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/Luis1Gonzalez/mi-lista-compras">Mi lista de compras – Lista de la compra familiar</a></h3>
-      <p>Compartida en tiempo real entre toda la casa y funciona sin conexión dentro del supermercado.</p>
+      <p>Lista compartida en tiempo real que funciona sin conexión dentro del supermercado.</p>
       <p><sub>React · Supabase · PWA</sub></p>
     </td>
     <td width="50%" valign="top">
