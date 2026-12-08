@@ -1,28 +1,79 @@
+<img src="assets/banner.svg" alt="Luis González · Programador de producción CNC · Desarrollo web" width="100%">
+
 ## Hola, soy Luis 👋
 
 Programador de producción CNC en Zaragoza. Llevo desde 2016 en el sector del metal: almacén, plegado, corte láser y, desde 2024, oficina técnica programando con Lantek y NC Express.
 
 Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una planta. A partir de esas necesidades desarrollo herramientas web sencillas para organizar y seguir el trabajo de producción.
 
-### Proyectos
+## 🏭 Proyecto destacado
 
-| Proyecto | Qué hace | Stack |
-| --- | --- | --- |
-| **WebCNC** | Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Hoy está incorporado al ERP de la empresa. *(Repo propio próximamente.)* | React · Supabase |
-| [**mes-metal**](https://github.com/Luis1Gonzalez/mes-metal) | Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol. [Ver demo](https://luis1gonzalez.github.io/mes-metal/) | React · Supabase |
-| [**order-manager**](https://github.com/Luis1Gonzalez/order-manager) | Gestor de pedidos online para una carnicería (proyecto de portafolio). [Ver demo](https://pedidos-carniceria.netlify.app/) | Next.js · PostgreSQL · Supabase |
-| [**mi-lista-compras**](https://github.com/Luis1Gonzalez/mi-lista-compras) | Lista de la compra compartida para la familia. | React · Supabase |
-| [**fp-tracker**](https://github.com/Luis1Gonzalez/fp-tracker) | Organizador de tareas, apuntes y evaluaciones del FP. | JavaScript |
+### [mes-metal](https://github.com/Luis1Gonzalez/mes-metal) · [Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
 
-### Herramientas
+Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol.
 
-**Producción:** Lantek · NC Express · programación CNC · plegado y corte láser
-**Desarrollo:** JavaScript · React · Next.js · Supabase · WordPress · n8n
+<a href="https://luis1gonzalez.github.io/mes-metal/">
+  <img src="https://raw.githubusercontent.com/Luis1Gonzalez/mes-metal/main/docs/capturas/tablero-lotes.png" alt="Tablero de lotes de mes-metal" width="100%">
+</a>
 
-### Formación
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
-- Técnico Superior en Programación de la Producción en Fabricación Mecánica (en curso)
+## 🧰 Otros proyectos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ WebCNC</h3>
+      <p>Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Hoy está incorporado al ERP de la empresa.</p>
+      <p><sub>React · Supabase · <i>Repo propio próximamente</i></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥩 <a href="https://github.com/Luis1Gonzalez/order-manager">order-manager</a></h3>
+      <p>Gestor de pedidos online para una carnicería: pedidos por categorías, ticket imprimible y panel de gestión.</p>
+      <p><sub>Next.js · PostgreSQL · Supabase</sub> · <a href="https://pedidos-carniceria.netlify.app/"><b>Ver demo →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/Luis1Gonzalez/mi-lista-compras">mi-lista-compras</a></h3>
+      <p>Lista de la compra familiar en tiempo real, que funciona sin conexión en el supermercado.</p>
+      <p><sub>React · Supabase · PWA</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/Luis1Gonzalez/fp-tracker">fp-tracker</a></h3>
+      <p>Tareas, apuntes, notas, faltas y horario del ciclo de FP, con registro por QR.</p>
+      <p><sub>React · Supabase · PWA</sub></p>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Herramientas
+
+**Producción**
+
+![Lantek](https://img.shields.io/badge/Lantek-1F2937?style=flat-square)
+![NC Express](https://img.shields.io/badge/NC_Express-1F2937?style=flat-square)
+![Programación CNC](https://img.shields.io/badge/Programación_CNC-1F2937?style=flat-square)
+![Plegado](https://img.shields.io/badge/Plegado-1F2937?style=flat-square)
+![Corte láser](https://img.shields.io/badge/Corte_láser-1F2937?style=flat-square)
+
+**Desarrollo**
+
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,vite,tailwind,supabase,postgres,wordpress,git&perline=9" alt="JavaScript, React, Next.js, Vite, Tailwind, Supabase, PostgreSQL, WordPress, Git">
+
+![n8n](https://img.shields.io/badge/n8n_(automatizaciones)-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+## 🎓 Formación
+
+- Técnico Superior en Programación de la Producción en Fabricación Mecánica *(en curso)*
 - Bootcamp Full Stack, Neoland (2022)
 - Técnico Superior Universitario en Seguridad Industrial
 
-📫 [LinkedIn](https://www.linkedin.com/in/luis1gonzalez)
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/luis1gonzalez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
