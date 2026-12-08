@@ -48,14 +48,14 @@ Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, ca
     </td>
     <td width="50%" valign="top">
       <h3>🥩 <a href="https://github.com/Luis1Gonzalez/order-manager">Gestor de pedidos online para una carnicería</a></h3>
-      <p>Gestor de pedidos online para una carnicería: pedidos por categorías, ticket imprimible y panel de gestión.</p>
+      <p>Los clientes encargan por categorías y recogen sin hacer cola. Ticket imprimible y panel de gestión para la carnicería.</p>
       <p><sub>Next.js · PostgreSQL · Supabase</sub> · <a href="https://pedidos-carniceria.netlify.app/"><b>Ver demo →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/Luis1Gonzalez/mi-lista-compras">Mi lista de compras – Lista de la compra familiar</a></h3>
-      <p>Lista de la compra familiar en tiempo real, que funciona sin conexión en el supermercado.</p>
+      <p>Compartida en tiempo real entre toda la casa y funciona sin conexión dentro del supermercado.</p>
       <p><sub>React · Supabase · PWA</sub></p>
     </td>
     <td width="50%" valign="top">
