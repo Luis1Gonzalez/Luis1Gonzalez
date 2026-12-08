@@ -8,7 +8,9 @@ Haber estado a pie de máquina me ayuda a ver dónde se pierde tiempo en una pla
 
 ## 🏭 Proyectos destacados
 
-### [mes-metal](https://github.com/Luis1Gonzalez/mes-metal) · [Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
+### [MES-metal – Gestión de producción para un taller de chapa](https://github.com/Luis1Gonzalez/mes-metal)
+
+[Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
 
 Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol.
 
@@ -21,7 +23,9 @@ Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de produc
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
-### [Enrolla2](https://github.com/Luis1Gonzalez/Enrolla2) · [Ver demo →](https://luis1gonzalez.github.io/Enrolla2/)
+### [Enrolla2 – Sistema de pedidos para un foodtruck](https://github.com/Luis1Gonzalez/Enrolla2)
+
+[Ver demo →](https://luis1gonzalez.github.io/Enrolla2/)
 
 Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, caja, pantalla de cocina (KDS), mostrador con código de recogida, pantalla de turnos y panel de ventas, todo en tiempo real y con PIN por rol.
 
@@ -38,24 +42,24 @@ Sistema de pedidos para un foodtruck de shawarmas: carta por QR en el móvil, ca
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ WebCNC</h3>
+      <h3>⚙️ WebCNC – Organización y seguimiento de la producción</h3>
       <p>Desarrollado en colaboración con Cimesa. Organiza el trabajo del departamento de producción: secuencia de lotes, lanzamiento a taller y seguimiento por fases hasta la expedición. Está incorporado al ERP de la empresa.</p>
       <p><sub>React · PostgreSQL · <i>Colaboración con Cimesa</i></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🥩 <a href="https://github.com/Luis1Gonzalez/order-manager">order-manager</a></h3>
+      <h3>🥩 <a href="https://github.com/Luis1Gonzalez/order-manager">Gestor de pedidos online para una carnicería</a></h3>
       <p>Gestor de pedidos online para una carnicería: pedidos por categorías, ticket imprimible y panel de gestión.</p>
       <p><sub>Next.js · PostgreSQL · Supabase</sub> · <a href="https://pedidos-carniceria.netlify.app/"><b>Ver demo →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Luis1Gonzalez/mi-lista-compras">mi-lista-compras</a></h3>
+      <h3>🛒 <a href="https://github.com/Luis1Gonzalez/mi-lista-compras">Mi lista de compras – Lista de la compra familiar</a></h3>
       <p>Lista de la compra familiar en tiempo real, que funciona sin conexión en el supermercado.</p>
       <p><sub>React · Supabase · PWA</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/Luis1Gonzalez/fp-tracker">fp-tracker</a></h3>
+      <h3>🎓 <a href="https://github.com/Luis1Gonzalez/fp-tracker">FP Tracker – Organizador para el ciclo de FP</a></h3>
       <p>Tareas, apuntes, notas, faltas y horario del ciclo de FP, con registro por QR.</p>
       <p><sub>React · Supabase · PWA</sub></p>
     </td>
