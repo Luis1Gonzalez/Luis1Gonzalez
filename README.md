@@ -1,10 +1,10 @@
-<img src="assets/banner.svg" alt="Luis González · Programador CNC · Planificación y control de la producción" width="100%">
+<img src="assets/banner.svg" alt="Luis González · Programador CNC · Desarrollo de herramientas para la gestión de la producción" width="100%">
 
 ## Hola, soy Luis 👋
 
-Programador CNC en Zaragoza, centrado en la planificación y el control de la producción. Llevo desde 2016 en el sector del metal: almacén, plegado, corte láser y, desde 2024, oficina técnica programando con Lantek y NC Express.
+Programador CNC en Zaragoza. Llevo desde 2016 en el sector del metal: empecé en almacén, pasé por plegado y corte láser, y desde 2024 programo punzonado y panelado en oficina técnica con Lantek y NC Express.
 
-Haber estado a pie de máquina me ayuda a entender qué necesita el taller y dónde se pierde tiempo en la planificación y el seguimiento de la producción. Con esa experiencia desarrollo **MES-metal**, un sistema de gestión de la producción para talleres de chapa que quiero llevar hasta un MES completo. También desarrollé, en colaboración con Cimesa, **WebCNC**, hoy incorporado al ERP de la empresa.
+En 2022 hice un bootcamp de desarrollo web y desde entonces aprendo a base de proyectos: me gusta explorar, probar y no parar hasta que algo funciona. Ahora estoy con **MES-metal**, un proyecto personal para gestionar la producción de un taller de chapa que voy ampliando poco a poco. Antes desarrollé **WebCNC** en colaboración con Cimesa.
 
 ## 🏭 Proyectos destacados
 
