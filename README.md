@@ -2,9 +2,11 @@
 
 ## Hola, soy Luis 👋
 
-Programador CNC en Zaragoza. Llevo desde 2016 en el sector del metal: empecé en almacén, pasé por plegado y corte láser, y desde 2024 programo punzonado y panelado en oficina técnica con Lantek y NC Express.
+Desde 2004 he trabajado en la industria y la construcción, en distintas áreas. En 2016 entré en el sector del metal, donde he pasado por cadenas de pintura, plegado y corte láser, y hoy trabajo en la oficina técnica de producción en Zaragoza: programo el punzonado y el panelado con Lantek y NC Express, y preparo la documentación de producción que necesitan las distintas secciones del taller.
 
-En 2022 hice un bootcamp de desarrollo web y desde entonces aprendo a base de proyectos: me gusta explorar, probar y no parar hasta que algo funciona. Ahora estoy con **MES-metal**, un proyecto personal para gestionar la producción de un taller de chapa que voy ampliando poco a poco. Antes desarrollé **WebCNC** en colaboración con Cimesa.
+Con el tiempo me interesé por el desarrollo de aplicaciones y empecé a formarme. Lo que empezó como curiosidad se ha convertido en algo que disfruto de verdad: aprender haciendo, probar y seguir hasta resolver el problema.
+
+Ahora estoy desarrollando **MES-metal**, un proyecto personal para gestionar la producción de un taller de chapa, que voy ampliando poco a poco con la idea de que llegue a ser un MES completo. Antes desarrollé **WebCNC** en colaboración con Cimesa.
 
 ## 🏭 Proyectos destacados
 
@@ -12,7 +14,7 @@ En 2022 hice un bootcamp de desarrollo web y desde entonces aprendo a base de pr
 
 [Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
 
-Sistema MES para un taller de chapa con punzonadora CNC: lotes y fases de producción, chapa y retales, torreta, incidencias y avisos en tiempo real, con permisos por rol. En desarrollo hasta llegar a ser un MES completo.
+Gestión de la producción de un taller de chapa: series, fases, material, herramientas e incidencias, con permisos por rol y avisos en tiempo real. Lo voy ampliando con el uso y mantenimiento de las máquinas, indicadores como el OEE y el control de almacén, hasta llegar a ser un MES completo.
 
 <a href="https://luis1gonzalez.github.io/mes-metal/">
   <img src="https://raw.githubusercontent.com/Luis1Gonzalez/mes-metal/main/docs/capturas/tablero-lotes.png" alt="Tablero de lotes de mes-metal" width="100%">
