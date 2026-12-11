@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Luis González · Programador CNC · Desarrollo de herramientas para la gestión de la producción" width="100%">
+<img src="assets/banner.svg" alt="Luis González · Oficina técnica de producción: programación y documentación · Desarrollo de aplicaciones para la producción" width="100%">
 
 ## Hola, soy Luis 👋
 
