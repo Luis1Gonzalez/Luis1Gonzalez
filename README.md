@@ -10,14 +10,14 @@ Ahora estoy desarrollando **MES-metal**, un proyecto personal para gestionar la 
 
 ## 🏭 Proyectos destacados
 
-### [MES-metal – Gestión de producción para un taller de chapa](https://github.com/Luis1Gonzalez/mes-metal)
+### MES-metal – Gestión de producción para un taller de chapa
 
-[Ver demo →](https://luis1gonzalez.github.io/mes-metal/)
+[Ver demo →](https://luis1gonzalez.github.io/mes-metal/) · Código privado, disponible bajo petición
 
 Gestión de la producción de un taller de chapa: series, fases, material, herramientas e incidencias, con permisos por rol y avisos en tiempo real. Lo voy ampliando con el uso y mantenimiento de las máquinas, indicadores como el OEE y el control de almacén, hasta llegar a ser un MES completo.
 
 <a href="https://luis1gonzalez.github.io/mes-metal/">
-  <img src="https://raw.githubusercontent.com/Luis1Gonzalez/mes-metal/main/docs/capturas/tablero-lotes.png?v=2" alt="Tablero de lotes de mes-metal" width="100%">
+  <img src="assets/mes-metal-tablero.png" alt="Tablero de lotes de MES-metal" width="100%">
 </a>
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
